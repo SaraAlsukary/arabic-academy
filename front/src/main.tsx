@@ -5,9 +5,17 @@ import './index.css'
 import App from './App.tsx'
 import './i18n';
 import { ToastContainer } from 'react-toastify';
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
+import { AuthProvider } from './context/AuthContext.tsx';
+const queryClient = new QueryClient();
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <ToastContainer position='top-center' className={'ltr'} />
-    <App />
-  </StrictMode>,
+    <AuthProvider>
+      <QueryClientProvider client={queryClient}>
+
+        <App />
+      </QueryClientProvider>
+    </AuthProvider>
+  </StrictMode >,
 )

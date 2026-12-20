@@ -11,10 +11,10 @@ import { isValidPhoneNumber, type CountryCode } from "libphonenumber-js";
 import { useTranslation } from "react-i18next";
 
 // --- الربط مع الباكند (معلّق مؤقتاً) ---
-// import { useNavigate } from "react-router-dom";
-// import { useRegister, useVerifyOtp, useResendOtp } from "../hooks/useAuthQueries";
-// import { parseApiError } from "../utils/handleApiError";
-// import { useAuth } from "../context/AuthContext";
+import { useNavigate } from "react-router-dom";
+import { useRegister, useVerifyOtp, useResendOtp } from "../hooks/useAuthQueries";
+import { parseApiError } from "../utils/handleApiError";
+import { useAuth } from "../context/AuthContext";
 import { countries } from "../utils/PhoneCode";
 
 export default function Register_account() {
@@ -23,11 +23,11 @@ export default function Register_account() {
     const isArabic = activeLang.startsWith("ar");
 
     // --- الربط مع الباكند (معلّق مؤقتاً) ---
-    // const registerMutation = useRegister();
-    // const verifyOtpMutation = useVerifyOtp();
-    // const resendOtpMutation = useResendOtp();
-    // const navigate = useNavigate();
-    // const { setIsAuthenticated } = useAuth();
+    const registerMutation = useRegister();
+    const verifyOtpMutation = useVerifyOtp();
+    const resendOtpMutation = useResendOtp();
+    const navigate = useNavigate();
+    const { setIsAuthenticated } = useAuth();
 
     const [isRegisterPending, setIsRegisterPending] = useState(false);
     const [isVerifyPending, setIsVerifyPending] = useState(false);
@@ -232,17 +232,17 @@ export default function Register_account() {
             toast.success(t("register_page.otp.verified_toast"));
         }, 500);
 
-        /*
+        
         verifyOtpMutation.mutate(
             { email: formData.email, otp: verificationCode },
             {
-                onSuccess: (data) => {
+                onSuccess: (data:any) => {
                     toast.success(t("register_page.otp.verified_toast"));
                     if (data?.token) localStorage.setItem("token", data.token);
                     if (setIsAuthenticated) setIsAuthenticated(true);
                     navigate("/home");
                 },
-                onError: (error) => {
+                onError: (error:any) => {
                     const parsed = parseApiError(error);
                     if (parsed.isValidation) {
                         setFieldErrors(parsed.errors);
@@ -253,7 +253,7 @@ export default function Register_account() {
                 },
             }
         );
-        */
+        
     };
 
     // 2. دالة إعادة إرسال الكود OTP (الربط مع الباكند معلّق مؤقتاً)
@@ -266,14 +266,14 @@ export default function Register_account() {
             toast.success(t("register_page.otp.resent_toast"));
         }, 500);
 
-        /*
+        
         resendOtpMutation.mutate(
             { email: formData.email },
             {
                 onSuccess: () => {
                     toast.success(t("register_page.otp.resent_toast"));
                 },
-                onError: (error) => {
+                onError: (error:any) => {
                     const parsed = parseApiError(error);
                     if (parsed.isValidation) {
                         setFieldErrors(parsed.errors);
@@ -284,7 +284,7 @@ export default function Register_account() {
                 },
             }
         );
-        */
+        
     };
 
     // 3. دالة إرسال نموذج التسجيل (الربط مع الباكند معلّق مؤقتاً)
@@ -333,7 +333,7 @@ export default function Register_account() {
             setShowVerificationField(true);
         }, 500);
 
-        /*
+        
         const payload = {
             first_name: formData.firstName,
             last_name: formData.lastName,
@@ -353,7 +353,7 @@ export default function Register_account() {
                 toast.success(t("register_page.registered_toast"));
                 setShowVerificationField(true);
             },
-            onError: (error) => {
+            onError: (error:any) => {
                 const parsed = parseApiError(error);
                 if (parsed.isValidation) {
                     setFieldErrors(parsed.errors);
@@ -363,7 +363,7 @@ export default function Register_account() {
                 }
             },
         });
-        */
+        
     };
 
     const handlePaste = (e: React.ClipboardEvent<HTMLInputElement>) => {
