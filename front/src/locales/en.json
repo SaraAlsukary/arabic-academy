@@ -1,0 +1,643 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "teachers": "Teachers",
+    "levels": "Levels",
+    "subjects": "Subjects",
+    "fees": "Fees",
+    "questions": "FAQ",
+    "comments": "Students reviews",
+    "support": "Support",
+    "services": "More Services",
+    "more": "More",
+    "contact": "Contact Us",
+    "register": "Register Now",
+    "login": "Login"
+  },
+  "register_page": {
+    "title": "Create Account",
+    "first_name": "First Name:",
+    "last_name": "Last Name:",
+    "country": "Country of Residence:",
+    "country_placeholder": "Select a country",
+    "dial_placeholder": "Dial code",
+    "age": "Age:",
+    "age_placeholder": "Select age",
+    "gender": "Gender:",
+    "gender_placeholder": "Select gender",
+    "gender_male": "Male",
+    "gender_female": "Female",
+    "education_level": "Education Level:",
+    "education_placeholder": "Select education level",
+    "education_options": {
+      "elementary": "Elementary School",
+      "middle": "Middle School",
+      "high": "High School",
+      "university": "University Degree",
+      "institute": "Technical Institute",
+      "master": "Master's Degree",
+      "phd": "Doctorate (PhD)"
+    },
+    "japanese_level": "Japanese Language Level:",
+    "japanese_level_placeholder": "Select Japanese level",
+    "level_hint_before": "Please click",
+    "level_hint_link": "here",
+    "level_hint_after": "to view study level details.",
+    "phone": "Phone Number:",
+    "email": "Email Address:",
+    "confirm_email": "Confirm Email Address:",
+    "password": "Password:",
+    "confirm_password": "Confirm Password:",
+    "show_password": "Show password",
+    "hide_password": "Hide password",
+    "submit_button": "Create Account",
+    "submitting": "Creating account...",
+    "registered_toast": "Registered successfully. Check your email to verify your account.",
+    "criteria": {
+      "length": "• Must be at least 8 characters long.",
+      "length_ok": "✓ At least 8 characters long.",
+      "upper": "• Must include at least one uppercase letter.",
+      "upper_ok": "✓ Includes at least one uppercase letter.",
+      "lower": "• Must include at least one lowercase letter.",
+      "lower_ok": "✓ Includes at least one lowercase letter.",
+      "number": "• Must include at least one number.",
+      "number_ok": "✓ Includes at least one number.",
+      "special": "• Must include at least one special character (!@#$%^&*~-_.).",
+      "special_ok": "✓ Includes at least one special character."
+    },
+    "errors": {
+      "country_required": "Please select a country.",
+      "email_mismatch": "Email addresses must be valid and matching.",
+      "invalid_phone": "Invalid phone number for the selected country.",
+      "password_mismatch": "Passwords do not match",
+      "password_criteria": "Password must meet all requirements listed below.",
+      "paste_disabled": "Pasting is not allowed here."
+    },
+    "otp": {
+      "title": "Verify Email",
+      "sent_to": "Verification code sent to:",
+      "label": "Verification Code (OTP):",
+      "verify_button": "Verify Account",
+      "verifying": "Verifying...",
+      "resend_button": "Resend Verification Code",
+      "resending": "Resending code...",
+      "verified_toast": "Email verified successfully",
+      "resent_toast": "Verification code resent"
+    }
+  },
+  "register_header": {
+    "title": "How to Register:",
+    "subtitle": "The registration process at our academy is simple and flexible, consisting of the following steps:",
+    "steps": [
+      {
+        "id": 1,
+        "title": "Create a Free Account:",
+        "desc": "Fill out the registration form to create an account at the Arab Academy, and you will receive a confirmation email to activate it."
+      },
+      {
+        "id": 2,
+        "title": "Placement Test:",
+        "desc": "Take the free online placement test to determine your appropriate study level."
+      },
+      {
+        "id": 3,
+        "title": "Choose the Right Course:",
+        "desc": "Based on your placement test results, choose the course that best fits your goals and start enrolling."
+      },
+      {
+        "id": 4,
+        "title": "Complete Payment:",
+        "desc": "Complete your payment using the available online methods (credit cards, PayPal, bank transfer)."
+      },
+      {
+        "id": 5,
+        "title": "Access Your Lessons:",
+        "desc": "After payment, you will get immediate access to the learning platform so you can start right away."
+      }
+    ]
+  },
+  "about_section": {
+    "eyebrow": "Arabic Language Services Center",
+    "title": "About us",
+    "p1": "We are a team of teachers of Arabic and Japanese languages, with long and rich experience in teaching Arabic and Japanese languages in different educational institutions and for age groups with different language levels. We have more than fifteen years of experience in the field of translation and interpreting, audio recording and narration, proofreading texts, scientific and literary research, and other works and activities related to the Arabic and Japanese languages.",
+    "p2": "Japanese culture is considered one of the cultures spread globally and widely, thanks to Japanese animation (anime), in addition to the various Japanese companies that export their products to many countries of the world, including Arab countries. But on the contrary, the interest in the Japanese language is limited to a small group of people in the Arab countries, and even this interest is almost non-existent in some of them. This is due to Japan's geographical distance from the Arab countries first, and to the great cultural and religious difference between the Arab countries and Japan second. We at the Arabic Language Services Center aim to bring Japan, its culture and language closer than ever before to the Arab world, by providing various types of services that help in that, starting with translation services from the Japanese language into Arabic and English and vice versa, passing through offering courses to study the Japanese language remotely (online), by Japanese professors who are fluent in the Arabic language, and ending with providing all kinds of consultations related to Japan and in various cultural, legal, commercial and other fields.",
+    "image_placeholder": "Image placeholder — set your image path such as /imgs/about.jpeg"
+  },
+  "services_section": {
+    "title": "Our services :",
+    "intro": "The Arabic Service Center (ASC) aims to provide various types of services related to the Arabic and Japanese language. Our main services are as follows.",
+    "items": {
+      "s1": {
+        "desc": "Translation from Arabic to other languages and vice versa."
+      },
+      "s2": {
+        "desc": "Consecutive and simultaneous interpretation from Arabic to Japanese and English and vice versa."
+      },
+      "s3": {
+        "desc": "Proofreading of texts translated from Arabic to other languages and vice versa."
+      },
+      "s4": {
+        "desc": "Audio or video recording in Arabic."
+      },
+      "s5": {
+        "desc": "Transcription of audio recordings in multiple languages ​​and translation of the transcribed text into Arabic or other languages"
+      },
+      "s6": {
+        "desc": "Proofreading of scientific and literary texts and papers written in Arabic or Japanese."
+      }
+    }
+  },
+  "teachers_section": {
+    "title": "Teaching Staff",
+    "intro": "A blend of deep experience and knowledge of both the Arabic and Japanese languages and cultures… At the Japanese Language Academy, we take pride in a distinguished team of instructors who combine deep experience and knowledge in both Japanese and Arabic language and culture. Our teaching team includes a diverse group of professors, including Japanese instructors fluent in Arabic, giving our students a unique and comprehensive learning experience. Instructors at the Japanese Language Academy bring strong academic backgrounds and rich experience in teaching Japanese to Arabic speakers. Their deep understanding of both Japanese and Arabic cultures helps them teach the language and share Japanese culture in an interactive and engaging way. With their thorough knowledge of the structural differences between Arabic and Japanese, they provide explanations tailored to students' needs and help them overcome linguistic challenges. Our teaching team uses innovative methods—including interactive activities and modern educational tools—to foster a motivating learning environment that encourages exploration and active participation. We believe that understanding a language goes beyond grammar and vocabulary to include the customs and traditions that shape its essence, so we strive to make every lesson rich in valuable insights and cultural experiences that build effective communication and deeper cultural understanding. We are proud of our diverse team that strengthens cross-cultural understanding and builds a cultural bridge between the Arab world and Japan.",
+    "group_alt": "Teaching Staff",
+    "members": {
+      "t1": {
+        "name": "Prof. Yoko Tanaka:",
+        "lead": "Holds a Master's degree in Education from the University of Tokyo and has specialized in teaching Japanese to international learners for over 10 years. Fluent in Arabic, she works with Arab students to develop their speaking and effective communication skills.",
+        "details": []
+      },
+      "t2": {
+        "name": "Prof. Nahed Al-Mare'i",
+        "lead": "From a passion for the Japanese language to fulfilling an academic dream… I began my journey studying Japanese in 2009, earning a bachelor's degree from the Faculty of Arts and Humanities, Department of Japanese Language, at Damascus University. My first experience as a teaching assistant in the Japanese Language Department was a foundational step toward an academic career aimed at sharing the beauty and literature of this language with my students.",
+        "details": [
+          "During that period, I also worked as a Japanese language instructor at the Higher Institute of Languages at Damascus University, which strengthened my experience and deepened my knowledge of teaching Japanese to non-native speakers. My passion for Japanese culture led me to travel to Japan to continue my academic studies, where I earned a Master's degree in Japanese Literature from the University of Tsukuba in 2015, and continued to earn my Ph.D. in Japanese Literature from the same university in 2020. My years of study in Japan were rich in challenges and opportunities, introducing me to the depths of Japanese literature and culture beyond language alone and inspiring me to return home and help pass on this knowledge.",
+          "Currently, I serve as a faculty member at Damascus University, striving to provide enriching education that inspires students to understand and appreciate Japanese culture.",
+          "Working at the Japanese Language Academy is a key part of my future goals, as I aspire to nurture a new generation of Japanese learners among Arabic speakers and empower them to build cultural and academic bridges connecting the Japanese and Arab cultures."
+        ]
+      },
+      "t3": {
+        "name": "Prof. Mieko Nishiuchi",
+        "lead": "Japanese expertise with Arabic fluency for a distinguished learning experience…\nMy passion for the Arabic language and culture began early, and I spent years living and working in the Arab region, immersing myself in daily life and Arab culture and mastering the Arabic language.",
+        "details": [
+          "With my rich background combining traditional Japanese culture and a deep understanding of Arab culture, I aim to be a true cultural bridge enabling students to gain a genuine and deep grasp of Japanese.",
+          "As a Japanese teacher, I strive to make learning Japanese an interactive and engaging experience through innovative strategies that simplify core fundamentals and build skills for everyday and academic use.",
+          "Because I understand the challenges Arab students may face when learning Japanese, I use teaching approaches that connect Japanese words and concepts with their Arabic counterparts to strengthen comprehension and build student confidence.",
+          "Alongside my passion for teaching, I have extensive experience translating between Japanese, Arabic, and English, allowing me to explain vocabulary and expressions accurately across contexts for a well-rounded grasp of the language.",
+          "Recognizing the richness and nuances of Japanese expressions—much like in Arabic—I simplify complex concepts and make them accessible so learning becomes inspiring and professional.",
+          "Through teaching Japanese at the Japanese Language Academy, I aim to inspire everyone eager to learn this language and introduce them to Japan's culture, values, and traditions."
+        ]
+      },
+      "t4": {
+        "name": "Prof. Khaled Suleiman",
+        "lead": "From a journey between two languages to building a bridge between two cultures… When I began my academic journey at the Faculty of Economics at Damascus University, Japan felt like a distant country in the far east, and all I knew of Japanese were the unfamiliar characters and words seen while watching Japanese anime.",
+        "details": [
+          "Suddenly and without prior plan, I enrolled at the Higher Institute of Languages at Damascus University, taking my first steps into the world of Japanese where a fascinating and rich world opened up before me.",
+          "From there, I received a scholarship to study Japanese at Tokyo University of Foreign Studies, spending a year in Japan amid the beauty of the language and depth of culture and realizing that language is a key to understanding an entire society.",
+          "I then returned where I started with renewed passion and worked as a translator at the Japan International Cooperation Agency (JICA) office in Damascus, experiencing firsthand how translation connects languages, cultures, and people.",
+          "I did not stop there; carrying a lasting connection to that world, I returned to pursue graduate studies across universities and completed my Master's and Ph.D., making Japan a second home both spiritually and intellectually.",
+          "Today, serving as a professor of Arabic language and culture at Japanese universities and institutes and teaching Arabic–Japanese translation skills, each lecture feels like offering a bridge across continents between the Arab world and Japan.",
+          "At the Japanese Language Academy, I aim to continue this mission, share my journey with passionate learners, and help them build their own bridges to a rich culture."
+        ]
+      }
+    }
+  },
+  "footer": {
+    "center_name": "Arabic Services Center (ASC)",
+    "tagline": "Bridging linguistic and cultural communication between the Arab world and Japan.",
+    "quick_links": "Quick Links",
+    "nav": {
+      "about": "About Us",
+      "services": "Our Services"
+    },
+    "contact_title": "Contact Information",
+    "address": "Address: Terrace K&K 201, 2000-4 Higashinakano, Hachioji, Tokyo, Japan 192-0351",
+    "office_phone_label": "Tel",
+    "office_phone": "050-6866-1791",
+    "mobile_label": "Mobile",
+    "mobile": "+819018409625",
+    "email": "contact@arabicsc.com",
+    "copyright": "Copyright © 2022 Arabic Services Center. All Rights Reserved."
+  },
+  "levels_section": {
+    "title": "Study Levels",
+    "intro": "The Japanese Language Academy offers a comprehensive study program for learning Japanese, designed specifically for Arabic speakers. The program is divided into several levels starting from the basics up to fluency, meeting different learner needs and building skills progressively. Study levels at the Japanese Language Academy are divided as follows:",
+    "items": {
+      "l1": {
+        "title": "1. Beginner Levels",
+        "description": "Beginner levels at the Japanese Language Academy are the starting point for learners new to Japanese. Students learn basic scripts (Hiragana and Katakana), pronunciation basics, core grammar, and foundational Kanji to understand simple sentences and everyday expressions while building listening and speaking confidence. They are divided into the following four levels:",
+        "subLevels": [
+          "1- Basic Beginner Level (J1)",
+          "2- Intermediate Beginner Level (J2)",
+          "3- Upper-Beginner Level (J3)",
+          "4- Advanced Beginner Level (J4)"
+        ]
+      },
+      "l2": {
+        "title": "2. Intermediate Levels",
+        "description": "After completing beginner levels, students move to intermediate levels where they construct more complex sentences and use varied grammatical structures. Learners expand vocabulary and expressions for daily life and unfamiliar situations, while developing reading comprehension with more Kanji across simple to intermediate texts. They are divided into the following four levels:",
+        "subLevels": [
+          "1- Pre-Intermediate Level (J5)",
+          "2- Basic Intermediate Level (J6)",
+          "3- Upper-Intermediate Level (J7)",
+          "4- Proficient Intermediate Level (J8)"
+        ]
+      },
+      "l3": {
+        "title": "3. Advanced Levels",
+        "description": "At the advanced levels, students understand and use Japanese in complex spoken and written contexts. Focus shifts to refining language skills through advanced structures and expanding technical and cultural vocabulary to communicate fluently in work, study, and everyday settings. They are divided into the following four levels:",
+        "subLevels": [
+          "1- Pre-Advanced Level (J9)",
+          "2- Intermediate Advanced Level (J10)",
+          "3- Basic Advanced Level (J11)",
+          "4- Proficient Advanced Level (J12)"
+        ]
+      },
+      "l4": {
+        "title": "4. Professional Levels",
+        "description": "Professional levels serve learners aiming to use Japanese proficiently in academic and career settings. Training focuses on complex texts such as academic research, specialized articles, and professional reports, alongside workplace communication including formal emails and reports. They are divided into the following four levels:",
+        "subLevels": [
+          "1- Pre-Professional Level (J13)",
+          "2- Intermediate Professional Level (J14)",
+          "3- Basic Professional Level (J15)",
+          "4- Advanced Professional Level (J16)"
+        ]
+      }
+    },
+    "skills_intro": "Every level at the Japanese Language Academy includes a comprehensive curriculum covering core language skills—reading, writing, listening, and speaking—tailored to each student's pace and needs. Language skills are divided as follows:",
+    "skills": {
+      "s1": {
+        "title": "1. Reading Skills:",
+        "text": "Reading skills cover diverse Japanese texts from simple passages to advanced material. Learners start with Hiragana and Katakana, progress to short sentences and texts with Kanji, and advance to literary and scientific texts with complex vocabulary and structures."
+      },
+      "s2": {
+        "title": "2. Writing Skills:",
+        "text": "Writing skills develop accurate expression using academic and workplace styles, progressing from simple sentences to essays, academic and professional reports, and formal Japanese business correspondence."
+      },
+      "s3": {
+        "title": "3. Listening Skills:",
+        "text": "Listening skills are emphasized across all levels, progressing from simple everyday conversations to advanced dialogues and lectures with formal and technical vocabulary through practical comprehension exercises."
+      },
+      "s4": {
+        "title": "4. Speaking Skills:",
+        "text": "Speaking skills build confidence when communicating with Japanese speakers across daily conversations and academic or professional discussions, focusing on clear pronunciation and context-appropriate expression."
+      }
+    },
+    "outro": "All these skills are taught at the Japanese Language Academy under specialized instructors who provide ongoing guidance, individual progress assessments, and tailored support so each student advances effectively at their own pace."
+  },
+  "subjects_section": {
+    "title": "Our Study Materials Include:",
+    "image_alt": "Study Materials",
+    "items": {
+      "m1": {
+        "title": "Interactive E-Books",
+        "desc": "Include exercises and quizzes for every level, with downloadable content you can read anytime."
+      },
+      "m2": {
+        "title": "Recorded Educational Videos",
+        "desc": "Allow you to follow lessons according to your own schedule."
+      },
+      "m3": {
+        "title": "Live Online Sessions",
+        "desc": "With specialized instructors to ask questions and get clear explanations."
+      }
+    }
+  },
+  "fees_section": {
+    "title": "Tuition Fees:",
+    "image_alt": "Japanese Language Academy",
+    "lead": "At the Japanese Language Academy, we believe that the opportunity to learn Japanese should be accessible to everyone regardless of financial or living circumstances. Therefore, the Academy does not seek financial profit, but aims to empower students to learn Japanese at the highest standard of quality and mastery, prioritizing learners worldwide who have limited access to specialized educational centers or universities.",
+    "intro_paragraphs": [
+      "Based on this vision, tuition fees at the Japanese Language Academy are set symbolically to cover only essential administrative expenses. Instructors teach on a near-voluntary basis out of genuine dedication to sharing the Japanese language without profit motives.",
+      "In addition, the Japanese Language Academy supports outstanding students through special merit scholarships, granting the top-performing student in each level the opportunity to advance to the next level fully funded by the Academy.",
+      "We also pay special attention to students living in conflict zones or facing severe financial hardship by offering dedicated need-based scholarships.",
+      "Through these policies, the Japanese Language Academy strives to make learning Japanese accessible to as many learners worldwide as possible within a fair and inclusive educational environment.",
+      "Tuition fees are standardized across all individual levels, with flexible enrollment options allowing students either to register per individual level or choose a comprehensive multi-level bundle at a reduced rate."
+    ],
+    "labels": {
+      "hours": "Study Hours",
+      "class_size": "Class Size",
+      "fee": "Tuition Fee",
+      "register_prefix": "Please click",
+      "register_link": "here",
+      "register_suffix": "to proceed to the registration page."
+    },
+    "packages": {
+      "j1": {
+        "title": "Basic Beginner Level (J1)",
+        "description": "Students start learning Japanese from scratch, mastering Hiragana and Katakana, accurate pronunciation, self-introductions, greetings, and basic personal information.",
+        "goals_title": "Objectives:",
+        "goals": [
+          "Learn basic scripts (Hiragana and Katakana)",
+          "Introduce oneself using simple nominal sentences",
+          "Understand core grammar and basic sentence structure",
+          "Build essential vocabulary for greetings, work, and daily routines"
+        ],
+        "hours": "30 study hours (2 sessions per week, 1.5 hours per session).",
+        "class_size": "Minimum 4 students and maximum 10 students per class.",
+        "fee": "30,000 JPY or the equivalent in the student's local currency.",
+        "register_label": "Register for this level"
+      },
+      "j2": {
+        "title": "Intermediate Beginner Level (J2)",
+        "description": "Students continue building vocabulary and more structured sentences, learning how to ask questions, use past and future verb forms, and handle everyday situations such as shopping and ordering at restaurants.",
+        "goals_title": "Objectives:",
+        "goals": [
+          "Master past and future verb conjugations",
+          "Form questions using interrogative particles and words",
+          "Expand comprehension of everyday conversations",
+          "Learn to read and write 40 Kanji characters"
+        ],
+        "hours": "30 study hours (2 sessions per week, 1.5 hours per session).",
+        "class_size": "Minimum 4 students and maximum 10 students per class.",
+        "fee": "30,000 JPY or the equivalent in the student's local currency.",
+        "register_label": "Register for this level"
+      },
+      "j16": {
+        "title": "Advanced Professional Level (J16)",
+        "description": "Focuses on using Japanese in advanced academic and professional environments, discussing complex political and economic issues, and writing professional analytical reports.",
+        "goals_title": "Focus Areas:",
+        "goals": [
+          "Discuss advanced political and economic topics",
+          "Write professional analyses and reports",
+          "Master specialized terminology in economics and politics",
+          "Develop academic research skills in Japanese"
+        ],
+        "hours": "30 study hours (2 sessions per week, 1.5 hours per session).",
+        "class_size": "Minimum 4 students and maximum 10 students per class.",
+        "fee": "30,000 JPY or the equivalent in the student's local currency.",
+        "register_label": "Register for this level"
+      },
+      "pro_bundle": {
+        "title": "Professional Levels Bundle",
+        "badge": "All-Inclusive Bundle",
+        "description": "Covers all levels from J13 to J16, enabling students to interact proficiently in advanced academic and workplace settings and handle specialized professional and research tasks.",
+        "goals_title": "Focus Areas:",
+        "goals": [
+          "Strengthen negotiation and management skills in professional settings",
+          "Write academic and executive-level reports",
+          "Navigate complex political and economic subjects",
+          "Enhance academic communication with native speakers"
+        ],
+        "hours": "120 study hours (2 sessions per week, 1.5 hours per session).",
+        "fee": "100,000 JPY or the equivalent in the student's local currency.",
+        "register_label": "Register for this bundle"
+      }
+    },
+    "payment_title": "Available Payment Methods:",
+    "notes": {
+      "title": "Important Notes:",
+      "items": [
+        "When 11 or more students enroll in the same level, classes are divided into two or more groups to maintain optimal class size.",
+        "All tuition fees include access to digital study materials, interactive exercises, and direct instructor support.",
+        "Tuition fees are non-refundable once the course has commenced.",
+        "A 25% tuition refund is available when enrolling in one of the comprehensive multi-level bundles."
+      ]
+    }
+  },
+  "faq_section": {
+    "title": "Why should I enroll my children in the Japanese Language Academy?",
+    "items": [
+      {
+        "title": "1. What is the Japanese Language Academy?",
+        "content": "The Japanese Language Academy is an online educational platform specialized in teaching Japanese to Arabic speakers. It offers courses from beginner to advanced levels, allowing students to learn from both Japanese- and Arabic-speaking instructors."
+      },
+      {
+        "title": "2. What sets the Japanese Language Academy apart from others?",
+        "content": "It is the first comprehensive platform dedicated to teaching Japanese to Arabic speakers worldwide, focusing on live classes with bilingual/native instructors and curricula tailored to Arabic speakers' needs, while integrating Japanese culture for deeper contextual understanding."
+      },
+      {
+        "title": "3. What study levels are available?",
+        "content": "We offer multiple levels ranging from introductory courses for complete beginners up to advanced levels focused on complex skills such as fluent conversation and academic writing."
+      },
+      {
+        "title": "4. How many weekly classes are there, and how long is each session?",
+        "content": "Each level offers up to two classes per week, with each session lasting 90 minutes to balance comprehension and consistency."
+      },
+      {
+        "title": "5. Can I learn Japanese from scratch?",
+        "content": "Yes. Introductory courses teach kana, core vocabulary, and simplified grammar so learners can progress smoothly to higher levels."
+      },
+      {
+        "title": "6. Who are the instructors?",
+        "content": "Our faculty includes experienced Japanese and Arab educators. Native Japanese teachers share authentic cultural and linguistic nuances, while Arab specialists in Japanese language and literature explain concepts clearly for Arabic speakers."
+      },
+      {
+        "title": "7. What is the registration process?",
+        "content": "Students register by filling out the online registration form and selecting their level. Our team then contacts them to confirm enrollment and share onboarding instructions."
+      },
+      {
+        "title": "8. How much do the courses cost?",
+        "content": "Tuition varies by level and required hours. Pricing details are available in the Fees section of the website."
+      },
+      {
+        "title": "9. Are certificates awarded after completing levels?",
+        "content": "Yes. Students receive completion certificates after passing each level to document their progress."
+      },
+      {
+        "title": "10. Can I join at any time?",
+        "content": "Yes. Registration is open year-round with flexible start dates based on each student's level and needs."
+      },
+      {
+        "title": "11. What is the teaching methodology?",
+        "content": "We combine Japanese-as-a-foreign-language curricula with interactive live online lessons emphasizing communication and practice, supported by digital materials and references."
+      },
+      {
+        "title": "12. How are students evaluated?",
+        "content": "Assessment includes short quizzes and practical projects during each level, plus a final exam."
+      },
+      {
+        "title": "13. Is support available outside class hours?",
+        "content": "Yes. Students can reach out via communication groups or email for questions and extra assistance."
+      },
+      {
+        "title": "14. Which online platform is used for teaching?",
+        "content": "Classes run on an interactive platform featuring screen sharing, a whiteboard, peer/teacher interaction, and lesson recordings for later review."
+      },
+      {
+        "title": "15. Are placement tests offered before starting?",
+        "content": "Yes. A free placement test is available for new students to recommend the most suitable level."
+      },
+      {
+        "title": "16. How long does each level take?",
+        "content": "Duration depends on curriculum scope and student pace, typically 3 to 4 months at two sessions per week."
+      },
+      {
+        "title": "17. Does the academy focus on dialects or only standard Japanese?",
+        "content": "Instruction centers on standard Japanese (標準語), with brief introductions to regional dialects (方言) to broaden linguistic awareness."
+      },
+      {
+        "title": "18. Do lessons cover all skills or only specific ones like speaking?",
+        "content": "Lessons cover reading, writing, listening, and speaking alongside grammar and vocabulary tailored to each level."
+      },
+      {
+        "title": "19. Are there lessons on Japanese culture?",
+        "content": "Yes. Dedicated cultural sessions cover customs, traditions, art, history, and social etiquette."
+      },
+      {
+        "title": "20. Do I need to buy textbooks?",
+        "content": "Most materials are provided digitally, though learners may optionally purchase established series such as Genki or Minna no Nihongo for self-study."
+      },
+      {
+        "title": "21. Are private lessons available?",
+        "content": "Yes. One-on-one tutoring is available and customized to individual goals or exam prep."
+      },
+      {
+        "title": "22. Do you offer JLPT preparation courses?",
+        "content": "Yes. Targeted JLPT prep courses cover reading, grammar, vocabulary, and listening."
+      },
+      {
+        "title": "23. Can I change my level if needed?",
+        "content": "Yes. Instructors review transfer requests and reassess the student to place them in the best-fitting level."
+      },
+      {
+        "title": "24. What are the refund policies upon withdrawal?",
+        "content": "Refund terms are flexible based on elapsed duration and withdrawal timing; please review the refund policy before enrolling."
+      },
+      {
+        "title": "25. How are students with learning difficulties supported?",
+        "content": "Extra support includes review sessions, tutoring, and academic advisors tailored to individual needs."
+      },
+      {
+        "title": "26. Are classes recorded for later viewing?",
+        "content": "Yes. Most sessions are recorded so students can revisit them anytime."
+      },
+      {
+        "title": "27. Can I study from a phone or tablet?",
+        "content": "Yes. Lessons are accessible across desktops, smartphones, and tablets."
+      },
+      {
+        "title": "28. Do I need to be available full-time?",
+        "content": "No. Flexible schedules accommodate working professionals and busy commitments."
+      },
+      {
+        "title": "29. Are the certificates accredited?",
+        "content": "Certificates are official completion certificates from the academy. For international proficiency recognition, students can prepare for the JLPT with us."
+      },
+      {
+        "title": "30. What is the class size?",
+        "content": "Classes are kept small—capped at 10 students—to ensure direct interaction with the instructor."
+      },
+      {
+        "title": "31. What payment methods are available?",
+        "content": "Payments are accepted via credit cards, bank transfers, and e-payment services such as PayPal, with full details provided at registration."
+      }
+    ]
+  },
+  "comments_section": {
+    "title": "What Our Students Say About the Japanese Language Academy",
+    "image_alt": "Japanese Language Academy student reviews",
+    "loading": "Loading comments...",
+    "prev": "Previous",
+    "next": "Next",
+    "go_to_slide": "Go to slide {{index}}"
+  },
+  "more_services_section": {
+    "title": "Additional Services:",
+    "image_alt": "Additional services at the Japanese Language Academy",
+    "items": [
+      {
+        "title": "Japanese Culture Workshops:",
+        "description": "We offer monthly workshops covering diverse topics such as popular culture, Japanese traditions, and the history of Japan."
+      },
+      {
+        "title": "Business Japanese Courses:",
+        "description": "Designed for learners who want to strengthen their language skills for Japanese workplace environments."
+      }
+    ]
+  },
+  "support_section": {
+    "title": "Technical Support:",
+    "image_alt": "Technical support for the Japanese Language Academy",
+    "paragraphs": [
+      "Our technical support team is available around the clock to assist you if you encounter any technical issues during your studies or registration.",
+      "Details have been enhanced to provide more comprehensive information about the academy's study programs and services."
+    ]
+  },
+  "login_page": {
+    "logo_alt": "Japanese Language Academy Logo",
+    "title": "Sign In",
+    "email_label": "Email Address:",
+    "email_placeholder": "example@mail.com",
+    "password_label": "Password:",
+    "password_placeholder": "••••••••",
+    "show_password": "Show password",
+    "hide_password": "Hide password",
+    "remember_me": "Save email and password",
+    "submit_button": "Sign In",
+    "submitting": "Signing in...",
+    "forgot_password": "Forgot your password?",
+    "or": "OR",
+    "create_account": "Create New Account",
+    "success_toast": "Signed in successfully",
+    "errors": {
+      "required": "Please enter your email and password",
+      "invalid_credentials": "Invalid email or password"
+    }
+  },
+  "home2": {
+    "academy_name": "the Arab Academy",
+    "about": {
+      "title": "The Arab Academy",
+      "image_alt": "About the Arab Academy",
+      "p1": "Welcome to",
+      "p2": ", the leading educational platform for teaching Arabic to non-native speakers. At",
+      "p3": "we offer an interactive and unique learning experience through a variety of lessons and activities supported by the latest educational technologies and advanced teaching methods. What sets us apart is our multicultural teaching team of native Arabic and Japanese speakers, providing an enjoyable and smooth learning journey that combines linguistic precision with cultural communication."
+    },
+    "vision": {
+      "title": "Our Vision:",
+      "image_alt": "Our Vision",
+      "p1": "Established to be a bridge connecting the Arab world and the globe through language and culture,",
+      "p2": "believes that learning a language is not just about grammar and vocabulary, but a window into understanding different cultures and civilizations. We aim to deliver comprehensive education that blends language mastery with cultural communication, empowering students to use Arabic confidently and professionally in everyday and career settings."
+    },
+    "mission": {
+      "title": "Our Mission:",
+      "image_alt": "Our Mission",
+      "p1": "The mission of",
+      "p2": "is to provide high-quality language education that enables learners to acquire Arabic effectively with a deep understanding of Arab culture. We strive to be the primary destination for anyone seeking to learn Arabic worldwide, combining interactive engagement with well-structured academic and linguistic foundations."
+    },
+    "what_we_do": {
+      "title": "What Do We Offer at the Arab Academy?",
+      "image_alt": "What we offer",
+      "items": [
+        {
+          "title": "1. Comprehensive Courses:",
+          "desc": "We offer diverse courses suited for all levels, from beginners to advanced learners, built on modern methodologies combining self-paced learning and live interaction."
+        },
+        {
+          "title": "2. Interactive Online Teaching:",
+          "desc": "We use the latest educational platforms to deliver interactive online lessons, allowing students to join virtual classes from anywhere and engage with native teachers."
+        },
+        {
+          "title": "3. Integrated Cultural Learning Program:",
+          "desc": "Alongside teaching Arabic, we provide materials and activities that help learners understand Arab culture, customs, and traditions."
+        },
+        {
+          "title": "4. Innovative Teaching Methods:",
+          "desc": "We rely on advanced technology such as adaptive learning, educational games, and interactive apps to make learning more engaging."
+        },
+        {
+          "title": "5. Private and Group Lessons:",
+          "desc": "We offer flexible lesson formats—whether you prefer learning in a group or need one-on-one private lessons tailored to your goals."
+        }
+      ]
+    },
+    "why_choose": {
+      "title": "Why Choose the Arab Academy?",
+      "image_alt": "Why choose us",
+      "items": [
+        {
+          "title": "1. Specialized Teaching Team:",
+          "desc": "Our team includes native Arabic teachers as well as experienced educators specialized in teaching Arabic to non-native speakers."
+        },
+        {
+          "title": "2. Flexible Learning:",
+          "desc": "We understand students have different schedules, so we offer flexible class times whether you prefer learning in the morning or evening."
+        },
+        {
+          "title": "3. Comprehensive Learning Resources:",
+          "desc": "In addition to live lessons, students receive a wide range of resources including e-books, audio files, and educational videos."
+        },
+        {
+          "title": "4. Supportive Learning Environment:",
+          "desc": "We foster a motivating environment that encourages participation and questions, giving individual attention to every learner."
+        },
+        {
+          "title": "5. Network of Learners and Experts:",
+          "desc": "Students can connect with fellow learners worldwide as well as experts and teachers, building a supportive educational community."
+        }
+      ]
+    }
+  }
+}
