@@ -1,0 +1,71 @@
+services:
+  # 1. واجهة العملاء
+  ar_frontend:
+    container_name: ar_frontend
+    build: ./front
+    restart: unless-stopped
+    networks:
+      - proxy_network
+
+  # 2. واجهة لوحة التحكم
+  ar_dashboard:
+    container_name: ar_dashboard
+    build: ./dashboard
+    restart: unless-stopped
+    networks:
+      - proxy_network
+
+  # 3. خلفية المشروع (API)
+  ar_backend:
+    container_name: ar_backend
+    build: ./back
+    restart: unless-stopped
+    environment:
+      - APP_ENV=production
+      - APP_DEBUG=false
+      - DB_CONNECTION=mysql
+      - DB_HOST=ar_db
+      - DB_PORT=3306
+      - DB_DATABASE=arabic_db
+      - DB_USERNAME=root
+      - DB_PASSWORD=arabic_root_pass
+    depends_on:
+      - ar_db
+    networks:
+      - default
+      - proxy_network
+
+  # 4. قاعدة البيانات
+  ar_db:
+    container_name: ar_db
+    image: mysql:8.0
+    restart: always
+    environment:
+      MYSQL_DATABASE: arabic_db
+      MYSQL_ROOT_PASSWORD: arabic_root_pass
+    volumes:
+      - ar_db_data:/var/lib/mysql
+    networks:
+      - default
+
+  # 5. إدارة قواعد البيانات phpMyAdmin
+  ar_phpmyadmin:
+    container_name: ar_phpmyadmin
+    image: phpmyadmin/phpmyadmin
+    restart: always
+    environment:
+      PMA_HOST: ar_db
+    depends_on:
+      - ar_db
+    networks:
+      - default
+      - proxy_network
+
+volumes:
+  ar_db_data:
+
+networks:
+  default:
+  proxy_network:
+    external: true
+    name: global-proxy_default
