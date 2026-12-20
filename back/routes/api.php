@@ -14,6 +14,10 @@ use App\Http\Controllers\PlacementTestController;
 */
 
 // المصادقة وإنشاء الحساب
+
+Route::get('/hello', function () {
+    return response()->json(['message' => 'hello']);
+});
 Route::post('/register', [AuthController::class, 'register']);
 Route::post('/verify-otp', [AuthController::class, 'verifyOtp']);
 Route::post('/login', [AuthController::class, 'login']);
